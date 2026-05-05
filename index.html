@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>darling</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&family=Quicksand:wght@300;400;500&family=Poiret+One&family=Raleway:wght@100;200;300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Subtle cursor follow -->
+    <div class="cursor-dot" id="cursorDot"></div>
+
+    <!-- Star field canvas -->
+    <canvas id="starsCanvas"></canvas>
+
+    <!-- Clock -->
+    <div class="clock" id="clock">00:00:00</div>
+
+    <!-- Main -->
+    <main class="content">
+        <h1 class="nick">darling</h1>
+        <p class="bio">cute and lovely one</p>
+
+        <div class="socials">
+            <a href="#" class="social-icon" aria-label="Discord"><i class="fab fa-discord"></i></a>
+            <a href="#" class="social-icon" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+            <a href="#" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="social-icon" aria-label="Steam"><i class="fab fa-steam"></i></a>
+        </div>
+    </main>
+
+    <!-- Music Player -->
+    <div class="player" id="player">
+        <div class="player-track">
+            <span class="player-title">no track loaded</span>
+            <span class="player-artist">—</span>
+        </div>
+        <div class="player-bar">
+            <div class="player-progress" id="playerProgress"></div>
+        </div>
+        <div class="player-controls">
+            <button class="player-btn" id="prevBtn"><i class="fas fa-backward-step"></i></button>
+            <button class="player-btn player-btn--play" id="playBtn"><i class="fas fa-play"></i></button>
+            <button class="player-btn" id="nextBtn"><i class="fas fa-forward-step"></i></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
